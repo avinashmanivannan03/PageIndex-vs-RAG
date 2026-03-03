@@ -1,0 +1,27 @@
+fastapi
+uvicorn[standard]
+python-dotenv
+pydantic
+pydantic-settings
+loguru
+
+streamlit
+httpx
+
+langchain
+langchain-community
+langchain-huggingface
+langchain-text-splitters
+sentence-transformers
+faiss-cpu
+
+pypdf
+python-multipart
+
+groq
+
+# PageIndex SDK
+pageindex
+
+# For async and typing extras
+typing-extensions
